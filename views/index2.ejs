@@ -1,0 +1,32 @@
+<!-- Esta es otra forma de hacer el ejercicio  -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Other way</title>
+ </head>
+
+     <h1><%=title%></h1>
+    <p>Current Second: <%=seconds%></p>
+
+    <% if(seconds %2 === 0){%>
+    <ul>
+        <!-- Este .forEach() es un metodo que permite ejecutar la funcion
+          fruit por cada ino de los elementos de el vector "items" declarado en el index.js -->
+        <% items.forEach((fruit)=>{%>
+<li><%=fruit%></li>
+        <%})%>
+      
+     
+    </ul>
+    <%} else {%>
+    <p>no items to display</p>
+    <%}%>
+
+    <p><%-htmlContent%></p>
+
+    <%-include("footer.ejs")%>
+
+ </body>
+ </html>
